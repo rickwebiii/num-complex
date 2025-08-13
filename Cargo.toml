@@ -8,7 +8,7 @@ categories = ["algorithms", "data-structures", "science", "no-std"]
 license = "MIT OR Apache-2.0"
 name = "num-complex"
 repository = "https://github.com/rust-num/num-complex"
-version = "0.4.6"
+version = "0.4.7"
 readme = "README.md"
 exclude = ["/ci/*", "/.github/*"]
 edition = "2021"
@@ -24,7 +24,7 @@ optional = true
 version = "1"
 
 [dependencies.num-traits]
-version = "0.2.18"
+version = "0.3.0"
 default-features = false
 features = ["i128"]
 
@@ -57,3 +57,6 @@ bytemuck = ["dep:bytemuck"]
 rand = ["dep:rand"]
 rkyv = ["dep:rkyv"]
 serde = ["dep:serde"]
+
+[patch.crates-io]
+num-traits = { git = "https://github.com/rickwebiii/num-traits.git", branch = "rweber/wrapping" }
